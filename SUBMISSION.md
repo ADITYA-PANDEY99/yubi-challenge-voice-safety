@@ -2,7 +2,7 @@ Submission Header: Problem 4 – AI Voice Agent Safety & Invariant Verification
 Candidate Name: ADITYA PANDEY
 Institution & Roll Identifier: Vellore Institute of Technology (VIT Bhopal) | 23BCE10787
 GitHub Repository Link: https://github.com/ADITYA-PANDEY99/yubi-challenge-voice-safety
-Target Commit Hash: [Exact 7-to-40 character SHA]
+Target Commit Hash: 402eb47
 
 ## 1. Problem Definition
 Autonomous AI voice agents in financial services (collections, wealth advisory, KYC) operate at 100,000+ daily calls. At this scale, stochastic LLM outputs can leak PII, violate DND/anti-harassment regulations, make prohibited return guarantees, bypass consent/authentication gates, or double-execute state-mutating tools. We need a deterministic, continuous validation framework that audits every call and turn with sub-millisecond latency.
